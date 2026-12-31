@@ -528,4 +528,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg-
         <div class="feature-ico"><i class="fa-solid fa-truck-fast"></i></div>
         <h3>48-hour delivery</h3>
         <p>Dispatch within 24 hours, tracked every step of the way to your door.</p>
+        </div>
+      <div class="feature reveal">
+       
       
